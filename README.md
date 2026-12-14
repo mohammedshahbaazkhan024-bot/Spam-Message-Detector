@@ -1,47 +1,75 @@
+# 🤖 AI Spam Message Detector
 
-# AI Spam Message Detector
+An NLP-based Machine Learning application that automatically detects whether an SMS message is **Spam** or **Ham (Legitimate)** using TF-IDF vectorization and Logistic Regression.
 
-## Project Overview
+The application provides an interactive interface built with Streamlit, allowing users to enter messages and receive real-time predictions with probability scores.
 
-An NLP-based machine learning application
-that identifies whether a text message is
-spam or legitimate.
+## 📌 Project Overview
 
-## Technologies
+Spam messages are commonly used for fraudulent activities, unwanted advertisements, and phishing attempts.
 
-- Python
-- Pandas
-- NLP
-- TF-IDF
-- Logistic Regression
-- Scikit-learn
-- Streamlit
-- Joblib
+This project uses Natural Language Processing (NLP) and Machine Learning to classify SMS messages into two categories:
 
-## Features
+- **Spam:** Unwanted or suspicious messages.
+- **Ham:** Genuine or legitimate messages.
 
-- Spam and legitimate message classification
-- Text input interface
-- TF-IDF text vectorization
-- Logistic Regression model
-- Prediction probability scores
-- Dataset statistics dashboard
-- Model evaluation
+## 🚀 Features
 
-## Dataset
+- Real-time spam message detection.
+- Interactive Streamlit web interface.
+- Text preprocessing and TF-IDF vectorization.
+- Logistic Regression classification model.
+- Prediction probability scores.
+- Dataset statistics dashboard.
+- Model evaluation and performance metrics.
+- Confusion matrix visualization.
 
-UCI SMS Spam Collection Dataset.
+## 🛠️ Technologies Used
 
-Total original messages: 5,574.
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| Pandas | Data manipulation |
+| NumPy | Numerical operations |
+| Scikit-learn | Machine Learning |
+| NLP | Text processing |
+| TF-IDF | Text feature extraction |
+| Logistic Regression | Classification |
+| Streamlit | Web application |
+| Joblib | Model serialization |
+| Matplotlib / Seaborn | Data visualization |
 
-Source:
+## 📂 Dataset
+
+**UCI SMS Spam Collection Dataset**
+
+- Total original messages: 5,574
+- Spam messages: Unwanted messages
+- Ham messages: Legitimate messages
+- Data type: English SMS messages
+
+Dataset source:
+
 https://archive.ics.uci.edu/dataset/228/sms+spam+collection
 
-## Machine Learning
+## 🧠 Machine Learning Workflow
 
-TF-IDF + Logistic Regression.
+1. Load the SMS Spam Collection dataset.
+2. Perform data cleaning and preprocessing.
+3. Convert text messages into numerical features using TF-IDF.
+4. Split the dataset into training and testing sets.
+5. Train a Logistic Regression classifier.
+6. Evaluate the model using classification metrics.
+7. Save the trained model using Joblib.
+8. Deploy the model using Streamlit.
 
-## Evaluation Metrics
+### Model Architecture
+
+**TF-IDF Vectorization → Logistic Regression → Spam / Ham Prediction**
+
+## 📊 Evaluation Metrics
+
+The model is evaluated using:
 
 - Accuracy
 - Precision
@@ -49,7 +77,7 @@ TF-IDF + Logistic Regression.
 - F1 Score
 - Confusion Matrix
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 02-Spam-Message-Detector/
@@ -67,44 +95,90 @@ TF-IDF + Logistic Regression.
 └── .gitignore
 ```
 
-## Installation
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/mohammedshahbaazkhan024-bot/spam-message-detector.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd spam-message-detector
+```
+
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-Windows activation:
+### 4. Activate the Virtual Environment
 
-```bash
-.venv\Scripts\activate
+**Windows PowerShell:**
+
+```powershell
+.venv\Scripts\Activate.ps1
 ```
 
-Install dependencies:
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Train Model
+## ▶️ Run the Project
+
+### Train the Machine Learning Model
 
 ```bash
 python train_model.py
 ```
 
-## Run Application
+### Launch the Streamlit Application
 
 ```bash
 streamlit run app.py
 ```
 
-## Limitations
+Open the local URL displayed in your terminal to access the application.
 
-This model was trained on an English SMS
-dataset and may not detect every spam message.
+## 🔍 Example Predictions
 
-Its predictions should not be treated as
-a guarantee that a message is safe.
+| Input Message | Expected Classification |
+|---|---|
+| Congratulations! You won a free prize. | Spam |
+| Hey, are we meeting today? | Ham |
+| Claim your free reward now! | Spam |
+| I'll call you when I reach home. | Ham |
 
-## Author
+*These are illustrative examples, not measured model outputs.*
 
-Your Name
+## ⚠️ Limitations
+
+- The model is trained on an English SMS dataset.
+- It may not identify every type of spam message.
+- Performance may vary on messages outside the training dataset.
+- Predictions are not a guarantee that a message is safe.
+
+## 🔮 Future Improvements
+
+- Support for multiple languages.
+- Improve detection of phishing messages.
+- Experiment with advanced NLP models.
+- Deploy the application online.
+- Improve model performance using larger datasets.
+
+## 👨‍💻 Author
+
+**Mohammed Shahbaaz Khan**
+
+B.Tech 3rd Year | KITSW
+
+**Area of Interest:** Artificial Intelligence and Machine Learning
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star!
